@@ -1,37 +1,19 @@
 # **S-Parameters**
 
- 
+In general, the S21 parameter represents the transmission coefficient from Port m to Port n. When a good transmission from Port 1 to Port 2 is desired, a low insertion loss, and thus, a high magnitude and ideally low phase shift for S21 is wanted
 
-The notation for S-parameters represents the scattering parameters, and the numbers in the parentheses indicate the ports involved in the measurement. 
+In the notation Sij:
 
-For a two-port network, the S-parameter notation is typically written as Sij, where "i" and "j" represent the ports. In this specific case, S1(1)2(1) can be explained as follows: 
- 
+"i" represents the port where the signal is incident.
+"j" represents the port where the signal is either reflected or transmitted.
 
-S1(1)2(1): 
+So, for good transmission from Port 1 to Port 2:
 
-* The first number, "1" before the parentheses, indicates the port number for the incident signal. 
+You would want a low magnitude for S11 (reflection coefficient at Port 1).
+You would want a high magnitude and low phase shift for S21 (transmission coefficient from Port 1 to Port 2).
+Typically, a good transmission is indicated by a low insertion loss, meaning that most of the power incident at Port 1 is transmitted to Port 2 without significant loss or reflection.
 
-* The number inside the parentheses, also "1" in this case, indicates the port number for the reflected signal. 
+In summary, focus on optimizing S21 for low insertion loss to achieve good transmission from Port 1 to Port 2 in your system. Keep in mind that the specific design parameters of your waveguides and the nature of the materials used will play a role in determining the actual values of these S-parameters.
 
-* The second set of numbers, "2" before the parentheses, indicates the port number for the transmitted signal. 
-
-* The number inside the parentheses, again "1" in this case, indicates the port number for the coupled signal. 
- 
-
-So, to break it down further: 
-
-* S11 represents the reflection coefficient at Port 1. 
-
-* S21 represents the transmission coefficient from Port 1 to Port 2. 
-
-In general, for an N-port network, the S-parameter matrix would be written as Sij, where "i" represents the port where the signal is incident, and "j" represents the port where the signal is either reflected or transmitted.
-
-For example, in a three-port system: 
-
-* S11 is the reflection coefficient at Port 1. 
-
-* S21 is the transmission coefficient from Port 1 to Port 2. 
-
-* S31 is the transmission coefficient from Port 1 to Port 3. 
-
-In this scenario, where we have two dielectric rectangular waveguides separated by an air gap with two ports, S-parameters like S1(1)2(1) provide information about how the electromagnetic waves are reflected and transmitted at those specific ports in the structure. 
+## Brief
+In this scenario, the coefficient S2(1),1(1) means simply parameter S
