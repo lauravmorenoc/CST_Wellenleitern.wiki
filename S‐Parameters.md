@@ -7,13 +7,12 @@ In the notation Sij:
 "i" represents the port where the signal is incident.
 "j" represents the port where the signal is either reflected or transmitted.
 
-So, for good transmission from Port 1 to Port 2:
+So, for good transmission from Port 1 to Port 2 the following is wanted:
 
-You would want a low magnitude for S11 (reflection coefficient at Port 1).
-You would want a high magnitude and low phase shift for S21 (transmission coefficient from Port 1 to Port 2).
-Typically, a good transmission is indicated by a low insertion loss, meaning that most of the power incident at Port 1 is transmitted to Port 2 without significant loss or reflection.
+* A low magnitude for S11 (reflection coefficient at Port 1).
+* A high magnitude and low phase shift for S21 (transmission coefficient from Port 1 to Port 2).
 
-In summary, focus on optimizing S21 for low insertion loss to achieve good transmission from Port 1 to Port 2 in your system. Keep in mind that the specific design parameters of your waveguides and the nature of the materials used will play a role in determining the actual values of these S-parameters.
+In summary, focus on optimising S21 for low insertion loss to achieve good transmission from Port 1 to Port 2 in your system.
 
-## Brief
-In this scenario, the coefficient S2(1),1(1) means simply parameter S
+## Port Mode
+In this scenario, S-Parameters of the form Si(p1)j(p2) are given by CST because of the two possible modes of each port. The number p1 is the mode of port i and the number p2 is the mode of port j. For example, the coefficient S2(1),1(1) means simply parameter S21 when the port 2 is in mode 1 and the port 1 is in mode 1.
