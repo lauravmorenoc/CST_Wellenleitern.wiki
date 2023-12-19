@@ -35,13 +35,3 @@
 #### S2(2)1(1)
 ![image](https://github.com/lauravmorenoc/CST_Wellenleitern/assets/42346349/2f5316f1-a80a-4213-97a5-4a614493b5c3)
 
-
-### Veränderung des Neigungswinkel zwischen den beiden Wellenleitern
-
-#### S2(1)1(1)
-
-#### S1(1)1(1)
-
-#### S1(2)1(1)
-
-#### S2(2)1(1)
