@@ -10,7 +10,10 @@
 ![image](https://github.com/lauravmorenoc/CST_Wellenleitern/assets/42346349/ed5cda31-4547-44a2-af9a-e9043ee200ea)
 
 
-## Fixed inclination angle alpha=80° (sim2)
+## Fester Neigungswinkel von alpha=80° (sim2)
 
 ![image](https://github.com/lauravmorenoc/CST_Wellenleitern/assets/42346349/65fafc77-bdbe-4452-9f7e-c23d77c70262)
 
+## Fester Neigungswinkel von alpha=80° und eine vertikale Verschiebung von vert_slip=0.3 mm (sim2)
+
+![image](https://github.com/lauravmorenoc/CST_Wellenleitern/assets/42346349/21c7e8cf-fa90-4b7a-8b63-7d0677ea0c72)
